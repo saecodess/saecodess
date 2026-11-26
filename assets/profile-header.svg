@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title description">
+  <title id="title">Sae Codes</title>
+  <desc id="description">Backend development, bots, websites, and AI integrations. A dark crimson header.</desc>
+  <defs>
+    <linearGradient id="ground" x1="0" x2="1"><stop stop-color="#08070b"/><stop offset=".72" stop-color="#1d0b15"/><stop offset="1" stop-color="#08070b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#cf1431" stop-opacity=".2"/><stop offset="1" stop-color="#cf1431" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="300" rx="12" fill="url(#ground)"/>
+  <ellipse cx="1010" cy="130" rx="350" ry="225" fill="url(#halo)"/>
+  <g transform="rotate(-16 1010 140)" fill="none" stroke="#ad233d">
+    <ellipse cx="1010" cy="140" rx="275" ry="80" opacity=".18"/>
+    <ellipse cx="1010" cy="140" rx="230" ry="65" opacity=".28"/>
+    <ellipse cx="1010" cy="140" rx="184" ry="49" opacity=".45"/>
+    <ellipse cx="1010" cy="140" rx="133" ry="35" opacity=".65"/>
+    <ellipse cx="1010" cy="140" rx="87" ry="23" stroke="#e7a1ad" opacity=".6"/>
+  </g>
+  <circle cx="1010" cy="140" r="30" fill="#08070b" stroke="#d5a8b1" stroke-opacity=".65"/>
+  <rect x="64" y="62" width="4" height="38" fill="#cf1431"/>
+  <text x="86" y="89" fill="#b6aab3" font-family="Arial, sans-serif" font-size="17" letter-spacing="3">SAECODESS</text>
+  <text x="64" y="182" fill="#f6edf0" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Sae <tspan fill="#e72a46">Codes</tspan></text>
+  <text x="68" y="229" fill="#c4b6c0" font-family="Arial, sans-serif" font-size="22">Backend development · Bots · Web tools · AI integrations</text>
+</svg>
