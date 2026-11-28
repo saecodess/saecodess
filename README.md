@@ -1,5 +1,5 @@
 <a href="https://saefolio.vercel.app">
-  <img src="assets/profile-header.svg" width="100%" alt="Sae Codes. Backend development, bots, web tools, and AI integrations.">
+  <img src="assets/sae.png" width="100%" alt="Sae Codes. Backend development, bots, web tools, and AI integrations.">
 </a>
 
 ## Skills
