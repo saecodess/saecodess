@@ -6,7 +6,7 @@
 
 ### Hi, I'm Sae.
 
-I'm **Suhan Salian**, a developer from **Karnataka, India** building backend systems, Discord security tools, web platforms, and multi-agent desktop automation. I started writing software to solve real moderation and reliability problems while running active online communities.
+A developer from **Karnataka, India** building backend systems, Discord security tools, web platforms, and multi-agent desktop automation. I started writing software to solve real moderation and reliability problems while running active online communities.
 
 - **Portfolio:** [saefolio.vercel.app](https://saefolio.vercel.app)
 - **Currently building:** **SynthX** (`synthxbot.in`) and **IGRIS AI** *(in progress)*
