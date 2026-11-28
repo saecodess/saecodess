@@ -1,53 +1,67 @@
-<a href="https://saefolio.vercel.app">
-  <img src="assets/sae.png" width="100%" alt="Suhan Salian (Sae). Backend systems, Discord security tools, web platforms, and AI automation." />
-</a>
+<div align="center">
+  <a href="https://saefolio.vercel.app">
+    <img src="assets/sae.png" width="100%" alt="Suhan Salian (Sae)" />
+  </a>
+
+  <br /><br />
+
+  <!-- Animated Crimson Typing Header -->
+  <a href="https://saefolio.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=18&duration=2600&pause=900&color=FF4259&center=true&vCenter=true&width=720&lines=SUHAN+SALIAN+%2F%2F+SAE;BACKEND+SYSTEMS+%26+DISCORD+SECURITY;BUILDING+SYNTHX+%26+IGRIS+AI+(IN+PROGRESS);PYTHON+%C2%B7+NODE.JS+%C2%B7+TYPESCRIPT+%C2%B7+REACT" alt="Animated typing intro" />
+  </a>
+</div>
+
+---
+
+### `01 // ACTIVE & ARCHIVED ARCS`
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 · SynthX</strong> <code>PRODUCTION</code><br /><br />
+      Discord security &amp; moderation platform with an OAuth2 web dashboard, Redis anti-nuke cache, and PostgreSQL audit persistence.<br /><br />
+      <sub><code>Python</code> · <code>discord.py</code> · <code>Redis</code> · <code>PostgreSQL</code> · <code>Docker</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · IGRIS AI</strong> <code>IN PROGRESS</code><br /><br />
+      Personal desktop AI assistant built to understand screen context, control your PC, and automate multi-agent workflows.<br /><br />
+      <sub><code>Python</code> · <code>Electron</code> · <code>TypeScript</code> · <code>AI Agents</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 · MCForge.in</strong> <code>ARCHIVE</code><br /><br />
+      Creator portfolio builder for Minecraft players featuring live 3D skin previews, combat mode tags, and custom themes.<br /><br />
+      <sub><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Zustand</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `02 // CORE STACK`
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,react,electron,vite,tailwind,postgres,redis,docker,linux&theme=dark" alt="Tech Stack" />
+</div>
+
+---
+
+### `03 // LIVE TELEMETRY`
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=saecodess&show_icons=true&hide_border=false&bg_color=0B090B&title_color=FF4259&icon_color=D43847&text_color=F0EAE5&border_color=68151E" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saecodess&layout=compact&hide_border=false&bg_color=0B090B&title_color=FF4259&text_color=F0EAE5&border_color=68151E" alt="Top Languages" />
+</div>
 
 <br />
 
-### Hi, I'm Sae.
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saecodess&bg_color=0B090B&color=F0EAE5&line=D43847&point=FF4259&area=true&area_color=68151E&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" />
+</div>
 
-A developer from **Karnataka, India** building backend systems, Discord security tools, web platforms, and multi-agent desktop automation. I started writing software to solve real moderation and reliability problems while running active online communities.
+<br />
 
-- **Portfolio:** [saefolio.vercel.app](https://saefolio.vercel.app)
-- **Currently building:** **SynthX** (`synthxbot.in`) and **IGRIS AI** *(in progress)*
-- **Reach me:** [suhansalian740@gmail.com](mailto:suhansalian740@gmail.com) · Discord `@sae.codes` · Instagram [@suhan._.salian](https://instagram.com/suhan._.salian)
-
----
-
-### Selected Work
-
-| Arc | Project | Status | Overview | Stack |
-| :--- | :--- | :--- | :--- | :--- |
-| `01` | **[SynthX](https://synthxbot.in)** | `Production` | Discord security & moderation platform with an [OAuth2 dashboard](https://dash.synthxbot.in), Redis anti-nuke cache, and PostgreSQL audit persistence. | `Python` `discord.py` `Redis` `PostgreSQL` `OAuth2` `Docker` |
-| `02` | **IGRIS AI** | `In Progress` | Personal AI assistant built to understand screen context, control your PC, and run multi-agent desktop workflows. | `Python` `Electron` `TypeScript` `AI Agents` |
-| `03` | **MCForge.in** | `Archive` | Creator portfolio builder for Minecraft players featuring live 3D skin previews, combat tags, and custom themes. | `React` `TypeScript` `Vite` `Zustand` `Tailwind CSS` |
-
----
-
-### Technical Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Backend & Data** | `Python` · `Node.js` · `PostgreSQL` · `Redis` · `WebSockets` · `REST APIs` · `OAuth2` |
-| **Bots & Security** | `discord.py` · `discord.js` · `AntiNuke Systems` · `Audit Logging` · `Webhook Protections` |
-| **Frontend & Desktop** | `TypeScript` · `React` · `Electron` · `Vite` · `Zustand` · `Tailwind CSS` |
-| **AI & Infrastructure** | `AI Agents` · `LLM Workflows` · `Docker` · `Linux VPS` |
-
----
-
-### Communities & Operations
-
-- **[SynthX Development](https://discord.gg/YS9PvyHjzk)** · *Founder* — Product support, incident triage, and security configuration
-- **[RiftBron Studios](https://discord.gg/KWAX7jpwXQ)** · *Lead Developer* — Backend engineering, custom bots, and dev ops
-- **[GamerTitan](https://discord.gg/rVqBNqNzWM)** · *Manager (50k+)* — Server operations, staff workflows, and automation
-- **[ProBoiz95](https://discord.gg/proboiz95)** · *Server Admin* — Channel architecture, role permissions, and anti-abuse tooling
-- **[Khwaab](https://discord.gg/ZRdZ6WZEBH)** · *Owner* — Community hosting, custom bots, and moderation
-- **[MCForge](https://discord.gg/GyxsfrD4zv)** · *Founder (Archive)* — Past creator showcase & community hub
-
----
-
-<p align="center">
-  <a href="https://saefolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-SAEFOLIO.VERCEL.APP-9E1622?style=for-the-badge&labelColor=0B090B" alt="Portfolio" /></a>
-  <a href="https://synthxbot.in"><img src="https://img.shields.io/badge/SYNTHX-SYNTHXBOT.IN-9E1622?style=for-the-badge&labelColor=0B090B" alt="SynthX" /></a>
-  <a href="https://discord.com/users/1157369310411509770"><img src="https://img.shields.io/badge/DISCORD-@SAE.CODES-9E1622?style=for-the-badge&labelColor=0B090B" alt="Discord" /></a>
-</p>
+<div align="center">
+  <a href="https://saefolio.vercel.app">
+    <img src="https://img.shields.io/badge/ARCHIVE-SAEFOLIO.VERCEL.APP-9E1622?style=for-the-badge&labelColor=0B090B" alt="Portfolio" />
+  </a>
+</div>
