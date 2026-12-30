@@ -1,19 +1,82 @@
 {
   "username": "saecodess",
-  "name": "SUHAN",
-  "role": "Backend developer & systems builder. Also known as Sae.",
+  "role": "Backend developer. Discord security and AI.",
   "location": "Karnataka, India",
-  "about": [
-    { "when": "now", "msg": "building AI that actually does things (IGRIS)" },
-    { "when": "now", "msg": "studying computer applications" },
-    { "when": "ongoing", "msg": "hardening Discord servers with SynthX" },
-    { "when": "always", "msg": "asking: can I build something better?" }
-  ],
-  "stack": ["Python","JavaScript","TypeScript","Node.js","React","Electron","Vite","Tailwind CSS","PostgreSQL","Redis","Docker","Linux","Git","GitHub","Vercel","VS Code"],
   "projects": [
-    { "name": "SynthX", "link": "https://saefolio.vercel.app/#projects", "desc": "Discord server protection, moderation and automation.", "lang": "Python", "tags": ["Discord","Security","Dashboard"] },
-    { "name": "IGRIS AI", "link": "https://saefolio.vercel.app/#projects", "desc": "Assistant that turns plain language into real OS actions.", "lang": "Python", "tags": ["AI agents","Automation"] },
-    { "name": "Saefolio", "link": "https://saefolio.vercel.app", "desc": "My portfolio and the complete project archive.", "lang": "JavaScript", "tags": ["Web","Design"] }
+    {
+      "name": "SynthX",
+      "link": "https://synthxbot.in",
+      "desc": "Discord server protection, moderation and automation.",
+      "lang": "Python",
+      "tags": [
+        "Discord",
+        "Security",
+        "Dashboard"
+      ]
+    },
+    {
+      "name": "IGRIS AI",
+      "link": "https://sae.codes/#projects",
+      "desc": "Assistant that turns plain language into real OS actions.",
+      "lang": "Python",
+      "tags": [
+        "AI agents",
+        "Automation"
+      ]
+    },
+    {
+      "name": "sae.codes",
+      "link": "https://sae.codes",
+      "desc": "My portfolio and the complete project archive.",
+      "lang": "JavaScript",
+      "tags": [
+        "Web",
+        "Design"
+      ]
+    }
   ],
-  "links": { "Portfolio": "https://saefolio.vercel.app", "GitHub": "https://github.com/saecodess", "Instagram": "", "LinkedIn": "", "Email": "" }
+  "links": {
+    "Portfolio": "https://sae.codes",
+    "GitHub": "https://github.com/saecodess",
+    "Instagram": "",
+    "LinkedIn": "",
+    "Email": ""
+  },
+  "name": "SUHAN",
+  "about": [
+    {
+      "when": "now",
+      "msg": "building AI that actually does things (IGRIS)"
+    },
+    {
+      "when": "now",
+      "msg": "studying computer applications"
+    },
+    {
+      "when": "ongoing",
+      "msg": "protecting Discord servers with SynthX"
+    },
+    {
+      "when": "always",
+      "msg": "asking: can I build something better?"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Electron",
+    "Vite",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Linux",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "VS Code"
+  ]
 }
